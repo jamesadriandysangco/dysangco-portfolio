@@ -1,0 +1,18 @@
+# James Adrian W. Dysangco - Portfolio
+
+> Personal portfolio of James Adrian W. Dysangco (Adi), a BS Information Technology student at La Consolacion University of the Philippines and aspiring web developer from Malolos, Bulacan.
+
+## Sections
+
+- Home: intro and contact buttons
+- Projects: Cafe Rencontre, Student Information System, LCUP UBMS System
+- Skills: front-end, back-end, tools and design
+- About Me: background and timeline
+- Achievements: Microsoft Office Specialist, Foundational C# with Microsoft, JPSSITE seminars
+- Contact: phone, email, location
+
+## Links
+
+- [GitHub](https://github.com/jamesadriandysangco)
+- [LinkedIn](https://www.linkedin.com/in/james-adrian-dysangco-675030305/)
+- [Facebook](https://www.facebook.com/jamesadrian.dysangco)

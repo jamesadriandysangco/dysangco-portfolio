@@ -1,0 +1,222 @@
+{
+  "name": "James Adrian W. Dysangco",
+  "greeting": "Hi, I'm Adi",
+  "job": "Aspiring Web Developer from Malolos, Bulacan",
+  "intro": "BS Information Technology student at La Consolacion University of the Philippines, building web apps and systems for school and real users.",
+  "email": "jameswattdysangco@gmail.com",
+  "phone": "+63 995 405 4663",
+  "phoneTel": "+639954054663",
+  "location": "Malolos, Bulacan",
+  "emailSubject": "Hello via your portfolio",
+  "emailBody": "Hi James,\n\nI'm reaching out about ",
+  "contactNote": "Open to internships and web development projects. Email is the fastest way to reach me.",
+  "social": [
+    {
+      "icon": "SiGithub",
+      "link": "https://github.com/jamesadriandysangco"
+    },
+    {
+      "icon": "SiLinkedin",
+      "link": "https://www.linkedin.com/in/james-adrian-dysangco-675030305/"
+    },
+    {
+      "icon": "SiFacebook",
+      "link": "https://www.facebook.com/jamesadrian.dysangco"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Cafe Rencontre",
+      "image": "/projects/cafe-rencontre-thumb.webp",
+      "full": "/projects/cafe-rencontre.webp",
+      "alt": "Cafe Rencontre home page: coffee cups and potted plants behind the cafe name, a Bible verse and an Explore Menu button",
+      "meta": "2025",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Tailwind",
+        "MySQL",
+        "Figma"
+      ],
+      "colors": [
+        "#C08A5B",
+        "#9AA85E"
+      ]
+    },
+    {
+      "name": "Student Information System",
+      "image": "/projects/student-info-system-thumb.webp",
+      "full": "/projects/student-info-system.webp",
+      "alt": "Student Information System sign-in screen with username and password fields on a green background",
+      "meta": "2025",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Tailwind",
+        "MySQL"
+      ],
+      "colors": [
+        "#3FA36B",
+        "#2BC4A6"
+      ]
+    },
+    {
+      "name": "LCUP UBMS System",
+      "image": "/projects/lcup-ubms-thumb.webp",
+      "full": "/projects/lcup-ubms.webp",
+      "alt": "LCUP UBMS login page: the university seal and Every repair, on record headline beside the school email sign-in form",
+      "meta": "2026",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Tailwind",
+        "MySQL (Aiven)",
+        "React",
+        "Next.js",
+        "Vercel"
+      ],
+      "colors": [
+        "#5B7BD6",
+        "#F2C94C"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "name": "Microsoft Office Specialist",
+      "image": "/achievements/microsoft-office-specialist-thumb.webp",
+      "full": "/achievements/microsoft-office-specialist.webp",
+      "alt": "Certiport transcript listing the Microsoft Office Specialist Access 2019 Expert and Excel 2019 certifications",
+      "meta": "Certiport: Excel 2019 (May 2024) and Access 2019 Expert (December 2025)",
+      "colors": [
+        "#00A4EF",
+        "#7FBA00",
+        "#F25022"
+      ]
+    },
+    {
+      "name": "Foundational C# with Microsoft",
+      "image": "/achievements/freecodecamp-csharp-thumb.webp",
+      "full": "/achievements/freecodecamp-csharp.webp",
+      "alt": "freeCodeCamp and Microsoft Foundational C# developer certificate dated October 10, 2025",
+      "meta": "freeCodeCamp, October 2025",
+      "colors": [
+        "#9B5DE5",
+        "#68217A"
+      ]
+    },
+    {
+      "name": "IT Trends",
+      "image": "/achievements/jpssite-it-trends-thumb.webp",
+      "full": "/achievements/jpssite-it-trends.webp",
+      "alt": "La Consolacion University Philippines certificate of attendance for the JPSSITE Pace Level Up v. 4.0 seminar IT Trends: Navigating the Ever-Changing Digital Landscape, October 12, 2023",
+      "meta": "Seminar – JPSSITE, October 2023",
+      "colors": [
+        "#3090C0",
+        "#60B0E0"
+      ]
+    },
+    {
+      "name": "From Pixels to Perfection",
+      "image": "/achievements/jpssite-pixels-to-perfection-thumb.webp",
+      "full": "/achievements/jpssite-pixels-to-perfection.webp",
+      "alt": "La Consolacion University Philippines certificate of attendance for JPSSITE Pace Level Up v. 4.1, From Pixels to Perfection: Unleashing Creativity in Game Development and Graphic Designing, December 6, 2023",
+      "meta": "Seminar – JPSSITE, December 2023",
+      "colors": [
+        "#306090",
+        "#9ED8E8"
+      ]
+    }
+  ],
+  "skillsIntro": "Most of what I build is web apps, with React or Next.js on the front and ASP.NET or Laravel behind them.",
+  "skillsIntroPreview": {
+    "title": "Web apps",
+    "category": "Full stack",
+    "brands": [
+      "React",
+      "Next.js",
+      "ASP.NET",
+      "Laravel"
+    ]
+  },
+  "skills": [
+    {
+      "title": "Front-End",
+      "detail": "I write HTML, CSS, JavaScript and TypeScript, mostly through React and Next.js, and style with Tailwind CSS, Bootstrap or SCSS depending on the project.",
+      "category": "Web UI",
+      "brands": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "title": "Back-End",
+      "detail": "Server-side I work with PHP and Laravel, C# and ASP.NET, and MySQL databases hosted on Aiven, and I also code in Python and Java.",
+      "category": "Server",
+      "brands": [
+        "Laravel",
+        "C#",
+        "MySQL",
+        "Python"
+      ]
+    },
+    {
+      "title": "Tools & Design",
+      "detail": "I design in Figma, keep my code on GitHub, deploy with Vercel, and use AI tools like ChatGPT, Claude, GitHub Copilot and Gemini to debug and learn faster.",
+      "category": "Workflow",
+      "brands": [
+        "Figma",
+        "GitHub",
+        "Vercel",
+        "ChatGPT"
+      ]
+    }
+  ],
+  "about": [
+    "I'm Adi, a BS Information Technology student at La Consolacion University of the Philippines. I started in 2022 and I'm still studying until 2027. My first web pages came out of senior high at STI College Malolos, where I took the Mobile App and Web Development strand.",
+    "These days the front end is usually React or Next.js. For the back end I reach for ASP.NET or Laravel, depending on the project."
+  ],
+  "timeline": [
+    {
+      "year": "2026",
+      "items": [
+        "Built the LCUP UBMS System",
+        "Earned freeCodeCamp C# certification"
+      ]
+    },
+    {
+      "year": "2025",
+      "items": [
+        "Built Cafe Rencontre",
+        "Built a Student Information System",
+        "Earned Certiport Access certification"
+      ]
+    },
+    {
+      "year": "2024",
+      "items": [
+        "Earned Certiport Excel certification"
+      ]
+    },
+    {
+      "year": "2022",
+      "items": [
+        "Started BS Information Technology at La Consolacion University of the Philippines"
+      ]
+    },
+    {
+      "year": "2020",
+      "items": [
+        "Started Senior High School at STI College Malolos"
+      ]
+    },
+    {
+      "year": "2016",
+      "items": [
+        "Started Junior High School at Immaculate Conception School for Boys"
+      ]
+    }
+  ]
+}

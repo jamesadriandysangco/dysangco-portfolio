@@ -1,0 +1,4 @@
+body {
+  background: var(--page);
+  color: var(--fg);
+}

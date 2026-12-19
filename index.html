@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f1e8" />
+  <title>James Adrian W. Dysangco · Portfolio</title>
+  <meta name="description" content="Portfolio of James Adrian W. Dysangco, a BS Information Technology student at La Consolacion University of the Philippines. See the projects I've built, the tools I use, my certificates, and how to reach me." />
+  <meta name="author" content="James Adrian W. Dysangco" />
+  <meta name="application-name" content="James Adrian W. Dysangco" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png?v=3" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/icon-48.png?v=3" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png?v=3" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon-512.png?v=3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=3" />
+  <meta name="apple-mobile-web-app-title" content="Adi" />
+  <link rel="manifest" href="/site.webmanifest?v=3" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="James Adrian W. Dysangco" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="James Adrian W. Dysangco · Portfolio" />
+  <meta property="og:description" content="Aspiring Web Developer from Malolos, Bulacan. BS Information Technology student building web apps and systems for school and real users." />
+  <meta property="og:image" content="/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Dark card with an A monogram, the name James Adrian W. Dysangco, and the tagline Aspiring Web Developer from Malolos, Bulacan." />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="James Adrian W. Dysangco · Portfolio" />
+  <meta name="twitter:description" content="Aspiring Web Developer from Malolos, Bulacan. BS Information Technology student building web apps and systems for school and real users." />
+  <meta name="twitter:image" content="/og.png" />
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "James Adrian W. Dysangco",
+      "alternateName": "Adi",
+      "jobTitle": "BS Information Technology Student",
+      "email": "mailto:jameswattdysangco@gmail.com",
+      "address": { "@type": "PostalAddress", "addressLocality": "Malolos", "addressRegion": "Bulacan", "addressCountry": "PH" },
+      "alumniOf": "La Consolacion University of the Philippines",
+      "knowsAbout": ["React", "Next.js", "Tailwind CSS", "TypeScript", "Laravel", "ASP.NET", "MySQL"],
+      "sameAs": [
+        "https://github.com/jamesadriandysangco",
+        "https://www.linkedin.com/in/james-adrian-dysangco-675030305/",
+        "https://www.facebook.com/jamesadrian.dysangco"
+      ]
+    }
+  </script>
+
+  <link rel="preload" href="/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script>
+    (function () {
+      var savedTheme = null;
+      try {
+        savedTheme = window.localStorage.getItem("portfolio-theme");
+      } catch (error) {
+        savedTheme = null;
+      }
+      var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+      var isDark = savedTheme === "dark" || (savedTheme !== "light" && prefersDark);
+      document.documentElement.classList.toggle("dark", isDark);
+      document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+      document.querySelectorAll("meta[name='theme-color']").forEach(function (meta) {
+        meta.content = isDark ? "#141514" : "#f5f1e8";
+      });
+    })();
+  </script>
+</head>
+
+<body class="">
+
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
