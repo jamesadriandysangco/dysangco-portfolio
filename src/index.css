@@ -440,3 +440,26 @@ html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
+
+/* Phone / tablet only helpers */
+.touch-only {
+  display: none;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .touch-only {
+    display: block;
+  }
+
+  .touch-hide {
+    display: none !important;
+  }
+}
+
+.slide-track {
+  background: rgba(150, 150, 150, 0.18);
+}
+
+.slide-thumb {
+  background: rgba(150, 150, 150, 0.6);
+}

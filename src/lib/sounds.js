@@ -131,10 +131,20 @@ function play(key) {
   playFromPool(key);
 }
 
+// Phones and tablets: no tap / switch sounds.
+export function isTouchDevice() {
+  return (
+    typeof window !== "undefined" &&
+    window.matchMedia("(hover: none), (pointer: coarse)").matches
+  );
+}
+
 export function playClickSound() {
+  if (isTouchDevice()) return;
   play("click");
 }
 
 export function playSwitchSound() {
+  if (isTouchDevice()) return;
   play("switch");
 }

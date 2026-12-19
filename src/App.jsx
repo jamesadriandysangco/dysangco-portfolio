@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ClickSplash from "./components/ClickSplash";
 import ClickSound from "./components/ClickSound";
+import ScrollIndicator from "./components/ScrollIndicator";
 import SiteRoutes from "./routes/SiteRoutes";
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
       <Navbar />
       <ClickSplash />
       <ClickSound />
+      <ScrollIndicator />
       <main id="main" tabIndex={-1} className="flex-1 outline-none">
         <SiteRoutes />
       </main>

@@ -66,6 +66,7 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
   const [enlarged, setEnlarged] = useState(null);
   const [atStart, setAtStart] = useState(true);
   const [atEnd, setAtEnd] = useState(false);
+  const [slider, setSlider] = useState({ size: 1, offset: 0 });
 
   function updateEdges() {
     const track = trackRef.current;
@@ -73,6 +74,10 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
     const startPadding = parseFloat(getComputedStyle(track).paddingLeft) || 0;
     setAtStart(track.scrollLeft <= startPadding + 1);
     setAtEnd(track.scrollLeft + track.clientWidth >= track.scrollWidth - 1);
+    const max = track.scrollWidth - track.clientWidth;
+    const size = Math.max(track.clientWidth / track.scrollWidth, 0.15);
+    const progress = max > 0 ? Math.min(Math.max(track.scrollLeft / max, 0), 1) : 0;
+    setSlider({ size, offset: progress * (1 - size) });
   }
 
   useEffect(() => {
@@ -321,6 +326,16 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
               );
             })}
           </div>
+          {slider.size < 1 ? (
+            <div aria-hidden="true" className="touch-only shell mt-3">
+              <div className="slide-track relative mx-auto h-[3px] w-24 overflow-hidden rounded-full">
+                <div
+                  className="slide-thumb absolute top-0 h-full rounded-full transition-[left] duration-75"
+                  style={{ width: `${slider.size * 100}%`, left: `${slider.offset * 100}%` }}
+                />
+              </div>
+            </div>
+          ) : null}
         </Reveal>
       </div>
       <Lightbox image={enlarged} onClose={closeLightbox} />
