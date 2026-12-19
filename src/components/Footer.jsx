@@ -22,7 +22,7 @@ export default function Footer() {
           <button
             type="button"
             onClick={backToTop}
-            className="inline-flex min-h-6 shrink-0 items-center whitespace-nowrap text-fg underline decoration-line underline-offset-4 transition-colors duration-150 hover:decoration-fg"
+            className="tap-target inline-flex min-h-6 shrink-0 items-center whitespace-nowrap text-fg underline decoration-line underline-offset-4 transition-colors duration-150 hover:decoration-fg"
           >
             Back to top ↑
           </button>

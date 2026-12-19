@@ -23,7 +23,7 @@ export default function SoundToggle() {
       onClick={handleToggle}
       aria-label={enabled ? "Turn interface sound off" : "Turn interface sound on"}
       aria-pressed={enabled}
-      className="grid size-8 place-items-center rounded-full text-muted transition-colors duration-150 hover:bg-hover hover:text-fg"
+      className="tap-target grid size-8 place-items-center rounded-full text-muted transition-colors duration-150 hover:bg-hover hover:text-fg"
     >
       {enabled ? (
         <FiVolume2 aria-hidden="true" size={14} />

@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { GooeyNavbar } from "./gooey-navbar";
+import { GooeyNavbar, measureLabelWidth } from "./gooey-navbar";
 
 const NAV_ITEMS = [
   { label: "Home", link: "/" },
@@ -11,22 +11,47 @@ const NAV_ITEMS = [
   { label: "Contact", link: "/#contact" },
 ];
 
-const COMPACT_QUERY = "(max-width: 480px)";
+// Nav sizes from largest to smallest. The largest one that fits the screen is
+// used, so the bar never gets clipped on small phones or narrow tablets.
+// Pill height = fontSize + 2 * paddingY, kept at about 40px for easy tapping.
+const NAV_SIZES = [
+  { fontSize: 15, paddingX: 14, paddingY: 13, gap: 4, neighborPush: 10 },
+  { fontSize: 13, paddingX: 11, paddingY: 14, gap: 3, neighborPush: 8 },
+  { fontSize: 11, paddingX: 8, paddingY: 15, gap: 2, neighborPush: 6 },
+  { fontSize: 9.5, paddingX: 6, paddingY: 15, gap: 2, neighborPush: 5 },
+  { fontSize: 8.5, paddingX: 4.5, paddingY: 16, gap: 2, neighborPush: 4 },
+];
 
-function useCompactNavbar() {
-  const [compact, setCompact] = useState(
-    () => window.matchMedia(COMPACT_QUERY).matches,
+function navWidth(size) {
+  const pills = NAV_ITEMS.reduce(
+    (sum, item) => sum + Math.ceil(measureLabelWidth(item.label, size.fontSize) + size.paddingX * 2),
+    0,
   );
+  // gaps between pills + room for the active pill pushing both neighbours
+  return pills + size.gap * (NAV_ITEMS.length - 1) + size.neighborPush * 2;
+}
+
+function pickNavSize() {
+  const room = window.innerWidth - 24; // 12px side gutters
+  return NAV_SIZES.find((size) => navWidth(size) <= room) ?? NAV_SIZES[NAV_SIZES.length - 1];
+}
+
+function useFittingNavSize() {
+  const [size, setSize] = useState(pickNavSize);
 
   useEffect(() => {
-    const query = window.matchMedia(COMPACT_QUERY);
-    const update = () => setCompact(query.matches);
-    update();
-    query.addEventListener("change", update);
-    return () => query.removeEventListener("change", update);
+    const update = () => setSize(pickNavSize());
+    window.addEventListener("resize", update);
+    window.addEventListener("orientationchange", update);
+    // re-measure once the Geist web font has loaded
+    document.fonts?.ready.then(update);
+    return () => {
+      window.removeEventListener("resize", update);
+      window.removeEventListener("orientationchange", update);
+    };
   }, []);
 
-  return compact;
+  return size;
 }
 
 function getActiveIndex(pathname, hash) {
@@ -55,7 +80,7 @@ export default function Navbar() {
   const location = useLocation();
   const activeIndex = getActiveIndex(location.pathname, location.hash);
   const [scrolled, setScrolled] = useState(false);
-  const compact = useCompactNavbar();
+  const size = useFittingNavSize();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -113,12 +138,12 @@ export default function Navbar() {
             pillColor="var(--primary)"
             textColor="var(--nav-fg)"
             hoverTextColor="var(--nav-fg)"
-            fontSize={compact ? 9 : 15}
-            paddingX={compact ? 5 : 14}
-            paddingY={compact ? 10 : 11}
+            fontSize={size.fontSize}
+            paddingX={size.paddingX}
+            paddingY={size.paddingY}
             cornerRadius={999}
-            gap={compact ? 2 : 4}
-            neighborPush={compact ? 6 : 10}
+            gap={size.gap}
+            neighborPush={size.neighborPush}
           />
         </div>
       </div>

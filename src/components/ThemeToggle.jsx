@@ -74,11 +74,11 @@ function ThemeToggle() {
       onClick={toggleTheme}
       aria-label={isDark ? "Switch to light theme" : "Switch to dark theme"}
       aria-pressed={isDark}
-      className="relative grid h-8 w-[52px] grid-cols-2 items-center rounded-full bg-surface p-1 text-muted"
+      className="tap-target relative grid h-8 w-[52px] grid-cols-2 items-center rounded-full bg-surface p-1 text-muted"
     >
       <span
         aria-hidden="true"
-        className={`absolute left-1 top-1 size-6 rounded-full bg-page shadow-[0_1px_2px_rgba(0,0,0,0.08)] transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] ${
+        className={`absolute left-1 top-1/2 size-6 -translate-y-1/2 rounded-full bg-page shadow-[0_1px_2px_rgba(0,0,0,0.08)] transition-transform duration-200 ease-[cubic-bezier(0.22,1,0.36,1)] ${
           mounted && isDark ? "translate-x-5" : "translate-x-0"
         }`}
       />

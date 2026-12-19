@@ -33,7 +33,7 @@ function ArrowButton({ direction, disabled, onClick, label }) {
       onClick={onClick}
       disabled={disabled}
       aria-label={label}
-      className="grid size-7 place-items-center rounded-full bg-surface text-fg transition-[background-color,opacity] duration-200 hover:bg-surface-hover disabled:pointer-events-none disabled:opacity-35"
+      className="tap-target grid size-7 place-items-center rounded-full bg-surface text-fg transition-[background-color,opacity] duration-200 hover:bg-surface-hover disabled:pointer-events-none disabled:opacity-35"
     >
       <svg aria-hidden="true" viewBox="0 0 16 16" fill="none" className="size-3">
         <path
@@ -170,7 +170,7 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
                 <article
                   key={name}
                   data-project-card
-                  className="h-[280px] w-[320px] shrink-0 snap-start min-[810px]:h-[460px] min-[810px]:w-[620px]"
+                  className="h-[280px] w-[min(320px,calc(100vw-48px))] shrink-0 snap-start min-[810px]:h-[460px] min-[810px]:w-[620px]"
                 >
                   <div className="relative size-full rounded-2xl bg-[#0a0a0a]">
                     <button
@@ -213,7 +213,7 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
                           aria-hidden="true"
                           loading={index === 0 ? "eager" : "lazy"}
                           decoding="async"
-                          className="max-h-[160px] w-auto max-w-[280px] rounded-lg shadow-[0_16px_40px_rgba(0,0,0,0.55)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] min-[810px]:max-h-[300px] min-[810px]:max-w-[540px] min-[810px]:rounded-xl"
+                          className="max-h-[160px] w-auto max-w-[min(280px,100%)] rounded-lg shadow-[0_16px_40px_rgba(0,0,0,0.55)] transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04] min-[810px]:max-h-[300px] min-[810px]:max-w-[540px] min-[810px]:rounded-xl"
                         />
                         <span className="flex flex-col items-center gap-1 text-center">
                           <span className="text-balance text-[15px] font-medium leading-tight tracking-[-0.01em] text-white/85 min-[810px]:text-[16px]">
@@ -239,7 +239,7 @@ export default function WorkStrip({ id, label, items, viewLabel = "View" }) {
                           type="button"
                           onClick={() => closeCard(index)}
                           aria-label={`Close details for ${name}`}
-                          className="absolute right-2 top-2 z-10 grid size-8 place-items-center rounded-full text-white/60 outline-none transition-colors duration-150 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white min-[810px]:right-3 min-[810px]:top-3"
+                          className="tap-target absolute right-2 top-2 z-10 grid size-8 place-items-center rounded-full text-white/60 outline-none transition-colors duration-150 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white min-[810px]:right-3 min-[810px]:top-3"
                         >
                           <FiX aria-hidden="true" size={15} />
                         </button>

@@ -17,7 +17,7 @@ export function IconLink({ href, label, children, delay, external = true, reveal
       href={href}
       aria-label={label}
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-      className={`${reveal ? "reveal " : ""}group relative grid size-8 place-items-center rounded-full text-fg transition-colors duration-150 hover:bg-hover focus-visible:bg-hover active:bg-hover min-[810px]:size-7`}
+      className={`${reveal ? "reveal " : ""}tap-target group relative grid size-8 place-items-center rounded-full text-fg transition-colors duration-150 hover:bg-hover focus-visible:bg-hover active:bg-hover min-[810px]:size-7`}
       style={delay !== undefined ? { "--delay": `${delay}ms` } : undefined}
     >
       {children}
@@ -80,7 +80,7 @@ export default function Profile() {
             href={getGmailComposeUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="group relative inline-flex h-8 items-center overflow-hidden rounded-full bg-primary px-3.5 text-[15px] font-medium leading-none text-primary-fg min-[810px]:h-7 min-[810px]:px-3"
+            className="tap-target group relative inline-flex h-8 items-center justify-center overflow-hidden rounded-full bg-primary px-3.5 text-[15px] font-medium leading-none text-primary-fg min-[810px]:h-7 min-[810px]:px-3"
           >
             <span
               aria-hidden="true"
@@ -90,7 +90,7 @@ export default function Profile() {
           </a>
           <a
             href="#contact"
-            className="inline-flex h-8 items-center rounded-full border border-line px-3.5 text-[15px] font-medium leading-none text-fg transition-colors duration-150 hover:bg-hover min-[810px]:h-7 min-[810px]:px-3"
+            className="tap-target inline-flex h-8 items-center justify-center rounded-full border border-line px-3.5 text-[15px] font-medium leading-none text-fg transition-colors duration-150 hover:bg-hover min-[810px]:h-7 min-[810px]:px-3"
           >
             Contact Me
           </a>
@@ -129,7 +129,7 @@ export default function Profile() {
           style={{ "--delay": "380ms" }}
         >
           Not a Gmail user?{" "}
-          <a href={`mailto:${configData.email}`} className={LINK_CLASS}>
+          <a href={`mailto:${configData.email}`} className={`tap-target inline-flex items-center ${LINK_CLASS}`}>
             Mail me from your own app
           </a>
         </p>

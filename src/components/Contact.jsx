@@ -38,7 +38,7 @@ export default function Contact() {
               {href ? (
                 <a
                   href={href}
-                  className="relative z-10 min-w-0 break-all text-right text-body-copy text-fg underline decoration-line underline-offset-4 transition-colors duration-150 hover:decoration-fg min-[400px]:break-normal"
+                  className="tap-target relative z-10 inline-flex min-w-0 items-center justify-end break-all text-right text-body-copy text-fg underline decoration-line underline-offset-4 transition-colors duration-150 hover:decoration-fg min-[400px]:break-normal"
                 >
                   {value}
                 </a>

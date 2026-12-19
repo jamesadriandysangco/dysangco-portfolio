@@ -106,7 +106,7 @@ export const DEFAULT_NAV_ITEMS: NavItem[] = [
 let measureCanvas: HTMLCanvasElement | null = null;
 
 /** Pixel width of an uppercase Geist 600 label, keeping SVG pills and links in sync. */
-function measureLabelWidth(label: string, fontSize: number) {
+export function measureLabelWidth(label: string, fontSize: number) {
   const fallback = label.length * fontSize * 0.78;
   if (typeof document === "undefined") return fallback;
   measureCanvas ??= document.createElement("canvas");
